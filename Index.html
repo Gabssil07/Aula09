@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jogo da Velha</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Jogo da Velha</h1>
+
+    <!-- PERFIS DOS JOGADORES -->
+    <section class="players">
+      <div class="player" id="playerX">
+        <img src="https://cdn-icons-png.flaticon.com/512/1077/1077012.png" alt="Jogador X">
+        <div class="info">
+          <h2>Jogador X</h2>
+          <p class="symbol">X</p>
+        </div>
+      </div>
+      <div class="vs">⚔️</div>
+      <div class="player" id="playerO">
+        <img src="https://cdn-icons-png.flaticon.com/512/1077/1077063.png" alt="Jogador O">
+        <div class="info">
+          <h2>Jogador O</h2>
+          <p class="symbol">O</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATUS -->
+    <section class="info">
+      <div id="status">Vez de: <span id="currentPlayer">X</span></div>
+      <button id="restartBtn" class="btn">🔄 Reiniciar</button>
+    </section>
+
+    <!-- TABULEIRO -->
+    <section class="board" id="board">
+      <button class="cell" data-index="0"></button>
+      <button class="cell" data-index="1"></button>
+      <button class="cell" data-index="2"></button>
+      <button class="cell" data-index="3"></button>
+      <button class="cell" data-index="4"></button>
+      <button class="cell" data-index="5"></button>
+      <button class="cell" data-index="6"></button>
+      <button class="cell" data-index="7"></button>
+      <button class="cell" data-index="8"></button>
+    </section>
+
+    <!-- PLACAR -->
+    <section class="scoreboard">
+      <div>X: <span id="scoreX">0</span></div>
+      <div>O: <span id="scoreO">0</span></div>
+      <div>Empates: <span id="scoreTie">0</span></div>
+    </section>
+
+    <footer class="hint">Clique em uma célula para jogar. Quem fizer 3 em linha vence!</footer>
+  </main>
+
+  <script src="JS/Js.js"></script>
+</body>
+</html>
